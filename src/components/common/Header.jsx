@@ -7,7 +7,7 @@ const Header = () => {
     <nav className="relative bg-neutral text-[#868686] p-4 border-b border-white/5 drop-shadow-[0_0_19px_var(--color-primary)] z-50">
       <div className="max-w-7xl mx-auto flex justify-between items-center">
         <div className=" flex items-center gap-2 text-white font-bold text-2xl  md:text-3xl tracking-tight drop-shadow-[0_0_19px_var(--color-primary)]">
-          <Terminal size={24} className="text-primary" />
+          <Terminal size={24} className="text-primary" title="Terminal" />
           <span className="font-mono">PADILLA_DEV</span>
         </div>
         <div className="hidden md:flex items-center gap-8 font-mono text-lg">
@@ -17,7 +17,7 @@ const Header = () => {
           <a href="#stack" className="hover:text-primary transition-colors">
             STACK
           </a>
-          <a href="#contacto" className="hover:text-primary transition-colors">
+          <a href="#contact" className="hover:text-primary transition-colors">
             CONTACTO
           </a>
           <a
@@ -25,7 +25,7 @@ const Header = () => {
             download="CV_Padilla_Dev.pdf"
             className="flex items-center gap-2 bg-[#0f3f42] text-[#03c6d2] px-4 py-2 rounded-sm border-2 border-[#0b6b72] font-bold hover:bg-primary hover:text-black transition-all text-xs"
           >
-            <Download size={16} />
+            <Download size={16} title="Download" />
             RESUME_PDF
           </a>
         </div>
@@ -70,7 +70,7 @@ const Header = () => {
             download="CV_Padilla_Dev.pdf"
             className="flex items-center gap-2 bg-[#0f3f42] text-[#03c6d2] px-8 py-4 rounded-sm border-2 border-[#0b6b72] font-bold"
           >
-            <Download size={20} />
+            <Download size={20} title="Download" />
             RESUME_PDF
           </a>
         </div>

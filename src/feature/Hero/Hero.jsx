@@ -4,7 +4,7 @@ import TerminalBar from "../../components/ui/TerminalBar";
 const Hero = () => {
     return (
       <section className="min-h-[80vh] flex items-center justify-center p-6 bg-terminal-grid mb-4">
-        <div className="max-w-6xl w-full items-center bg-[#0a0a0a]/80  rounded-lg border border-gray-800 backdrop-blur-sm shadow-2xl pb-4 ">
+        <article className="max-w-6xl w-full items-center bg-[#0a0a0a]/80  rounded-lg border border-gray-800 backdrop-blur-sm shadow-2xl pb-4 ">
           <div className="bg-[#2a2a2a] w-full h-full flex items-center p-4 rounded-t-lg max-h-10 mb-4 justify-start gap-2 ">
             <div className="flex gap-2  group/controls">
               <div className="w-4 h-4 rounded-full bg-red-500 flex items-center justify-center cursor-pointer group">
@@ -65,7 +65,9 @@ const Hero = () => {
                 <div className="absolute inset-0 bg-primary/20 blur-3xl rounded-full"></div>
                 <img
                   src="/WhatsApp Image 2026-04-13 at 3.21.02 PM.jpeg"
-                  alt="Cristhian Padilla"
+                  alt="Cristhian Padilla - Desarrollador Full-Stack"
+                  title="Cristhian Padilla - Desarrollador Full-Stack"
+                  loading="eager"
                   className="relative w-full h-full object-cover border-2 border-primary rounded-xl grayscale hover:grayscale-0 transition-all duration-500 shadow-[0_0_20px_rgba(0,255,255,0.3)]"
                 />
               </div>
@@ -73,10 +75,10 @@ const Hero = () => {
 
             <div className="md:col-span-8 font-mono">
               <TerminalBar text="console.log('Hola')" />
-              <p className="text-gray-400 font-sans text-lg max-w-xl px-4 md:px-0">
-                <span className="text-primary">&gt;</span> ! Hola, soy Cristhian
-                Padilla
-              </p>
+              <h1 className="text-gray-400 font-sans text-lg max-w-xl px-4 md:px-0">
+                <span className="text-primary">&gt;</span> ! Hola, soy{" "}
+                <span className="text-white">Cristhian Padilla</span>
+              </h1>
               <TerminalBar text="npm run dev" />
               <h2 className="text-4xl md:text-7xl font-black tracking-tighter uppercase font-sans  px-4 md:px-0">
                 <span className="text-primary ">&gt;</span> Desarrollador{" "}
@@ -86,12 +88,14 @@ const Hero = () => {
               </h2>
 
               <p className="mt-6 text-gray-400 font-sans text-lg max-w-xl px-4 md:px-0">
-                Desarrollador Full-Stack & Mobile | Especialista en Soluciones
-                Multiplataforma. Experto en la creación de aplicaciones
-                escalables con React, Node.js y Flutter. Combino una sólida base
-                técnica en JavaScript y Java con la capacidad analítica para el
-                levantamiento de requerimientos y la gestión eficiente de bases
-                de datos relacionales.
+                Especialista en Soluciones Multiplataforma. Experto en la
+                creación de aplicaciones escalables con{" "}
+                <span className="text-white font-medium">
+                  React, Node.js y Flutter
+                </span>
+                . <span className="text-white font-medium"></span> Tecnólogo
+                ADSO con enfoque en gestión de bases de datos y análisis de
+                requerimientos.
               </p>
 
               <div className="mt-8 flex gap-4 px-4 md:px-0">
@@ -104,7 +108,7 @@ const Hero = () => {
               </div>
             </div>
           </div>
-        </div>
+        </article>
       </section>
     );
 };
